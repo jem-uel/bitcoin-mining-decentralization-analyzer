@@ -3,4 +3,4 @@ Your first Drafter website!
 https://jem-uel.github.io/bitcoin-mining-decentralization-analyzer/
 
 Video Demonstration Link
-https://drive.google.com/file/d/1vfnO3bZqV7yVGie3GyJiCQAVIAqmE--g/view?usp=sharing
+https://drive.google.com/file/d/1Ug6XsiRNCgs_zh_p6FpxOhI9dHCgJ7mN/view?usp=sharing
